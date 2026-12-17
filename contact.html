@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contact Me</h2>
+
+            <p>
+                Feel free to contact me by filling out the form below.
+            </p>
+
+            <form onsubmit="alert('Form completed successfully! This is a demo form.'); return false;">
+
+                <!-- Text Input -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required>
+                </div>
+
+                <!-- Email Input -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <!-- Textarea -->
+                <div class="form-group">
+                    <label for="message">Message or Feedback</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Write your message"
+                              required></textarea>
+                </div>
+
+                <!-- Checkboxes -->
+                <fieldset>
+                    <legend>Select Your Interests</legend>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interests"
+                               value="web-design">
+                        Web Design
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interests"
+                               value="programming">
+                        Programming
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="interests"
+                               value="database">
+                        Database
+                    </label>
+                </fieldset>
+
+                <!-- Radio Buttons -->
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="male">
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="not-specified">
+                        Prefer not to say
+                    </label>
+                </fieldset>
+
+                <!-- Dropdown Menu -->
+                <div class="form-group">
+                    <label for="department">Department</label>
+
+                    <select id="department"
+                            name="department"
+                            required>
+
+                        <option value="">Select Department</option>
+
+                        <option value="cse">
+                            Computer Science and Engineering
+                        </option>
+
+                        <option value="eee">
+                            Electrical and Electronic Engineering
+                        </option>
+
+                        <option value="bba">
+                            Business Administration
+                        </option>
+
+                        <option value="english">
+                            English
+                        </option>
+
+                        <option value="other">
+                            Other
+                        </option>
+
+                    </select>
+                </div>
+
+                <!-- Buttons -->
+                <div class="form-buttons">
+
+                    <button type="submit" class="submit-btn">
+                        Submit
+                    </button>
+
+                    <button type="reset" class="reset-btn">
+                        Reset
+                    </button>
+
+                    <button type="button"
+                            class="alert-btn"
+                            onclick="alert('Thank you for visiting my portfolio!')">
+                        Alert
+                    </button>
+
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jakaria. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
